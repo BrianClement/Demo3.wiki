@@ -10,8 +10,7 @@ Some text
 
 **Some text**
 
-
-__File:__ CheckFocusAlignment.ini
+**File:** CheckFocusAlignment.ini
 
 **Written by: **`XRAProcessor::CheckFocusAlignment()`
 
