@@ -7,4 +7,8 @@
 
 [Link text][reference text]
 
+abc def
+ghi
 
+abc def line ends with 2 spaces  
+ghi
