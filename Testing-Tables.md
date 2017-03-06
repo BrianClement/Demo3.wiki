@@ -8,6 +8,7 @@
 Another Table:
 
 | Parameter| units | Description |
+|---- | ----| ---|
 | chessboardCentreCol| pixels | Position of centre | 
 | chessboardCentreRow| pixels| Position of centre | 
 | meanDeltaXVerticalLines| |  
