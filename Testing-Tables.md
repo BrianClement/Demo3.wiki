@@ -12,8 +12,9 @@ Some text
 
 **File:** CheckFocusAlignment.ini
 
-**Written by: **`XRAProcessor::CheckFocusAlignment()`
+**Written by:** `XRAProcessor::CheckFocusAlignment()`
 
+**Written by:** whatever
 
 | Parameter| units | Description |
 |---- | ----| ---|
