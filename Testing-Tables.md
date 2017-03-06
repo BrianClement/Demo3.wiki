@@ -5,6 +5,9 @@
 | A | B and B again |
 
 Some text
+*Some text*
+**Some text**
+
 
 __File:__ CheckFocusAlignment.ini
 
