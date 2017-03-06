@@ -5,7 +5,9 @@
 | A | B and B again |
 
 Some text
+
 *Some text*
+
 **Some text**
 
 
