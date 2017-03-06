@@ -8,7 +8,7 @@ Some text
 
 __File:__ CheckFocusAlignment.ini
 
-__Written by: __ `XRAProcessor::CheckFocusAlignment()`
+**Written by: **`XRAProcessor::CheckFocusAlignment()`
 
 
 | Parameter| units | Description |
