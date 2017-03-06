@@ -1,9 +1,9 @@
 
-**File:** CheckFocusAlignment.ini
+**File:** `CheckFocusAlignmentRGB.ini`
 
 **Written by:** `XRAProcessor::CheckFocusAlignment()`
 
-**Content:**
+**Contents:**
 
 | Parameter| units | Description |
 |---- | ----| ---|
@@ -14,4 +14,16 @@
 | meanDeltaYHorizontalLines| |  
 | meanHorizontal1000b|  pixels per 1000 pixels |
 | meanDelta| | Mean of horiz and vertical deltas |
+| pixelsPermm| | 
+
+---
+
+**File:** `CheckRegistrationRGB.ini`
+
+**Written by:** `XRAProcessor::CheckFocusAlignment()`
+
+**Contents:**
+
+| Parameter| units | Description |
+|---- | ----| ---|
 | pixelsPermm| | 
