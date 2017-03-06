@@ -3,7 +3,7 @@
 
 **Written by:** `RGBProcessor::CheckFocusAlignment( ... )`
 
-**Contents of Section `[One Two Three]`**
+**Section `[Intermediate Parameters]`**
 
 | Parameter| units | Description |
 |---- | ----| ---|
@@ -13,9 +13,13 @@
 | meanVertical1000b| pixels per 1000 pixels | Slope of line |
 | meanDeltaYHorizontalLines| |  
 | meanHorizontal1000b|  pixels per 1000 pixels |
+
+**Section `[Transformation Parameters]`**
+
+| Parameter| units | Description |
+|---- | ----| ---|
 | meanDelta| | Mean of horiz and vertical deltas |
 | pixelsPermm| | 
-
 ---
 
 **File:** `CheckRegistrationRGB.ini`
