@@ -12,3 +12,5 @@ ghi
 
 abc def line ends with 2 spaces  
 ghi
+
+[reference text]: https://docs.gitlab.com/ee/user/markdown.html
