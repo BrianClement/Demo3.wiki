@@ -1,5 +1,5 @@
 
 | One | Two|
 |-----| ---|
-| 1 | 2 |
-| A | B|
+| a very long 1 | 2 |
+| A | B and B again |
