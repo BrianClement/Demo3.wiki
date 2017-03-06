@@ -1,7 +1,7 @@
 
 **File:** `CheckFocusAlignmentRGB.ini`
 
-**Written by:** `XRAProcessor::CheckFocusAlignment()`
+**Written by:** `RGBProcessor::CheckFocusAlignment( ... )`
 
 **Contents:**
 
@@ -20,10 +20,13 @@
 
 **File:** `CheckRegistrationRGB.ini`
 
-**Written by:** `XRAProcessor::CheckFocusAlignment()`
+**Written by:** `RGBProcessor::Locate( ... )`
 
 **Contents:**
 
 | Parameter| units | Description |
 |---- | ----| ---|
 | pixelsPermm| | 
+
+
+[BC 6-Mar-2017]
