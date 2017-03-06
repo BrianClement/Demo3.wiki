@@ -1,20 +1,9 @@
 
-| One | Two|
-|-----| ---|
-| a very long 1 | 2 |
-| A | B and B again |
-
-Some text
-
-*Some text*
-
-**Some text**
-
 **File:** CheckFocusAlignment.ini
 
 **Written by:** `XRAProcessor::CheckFocusAlignment()`
 
-**Written by:** whatever
+**Content:**
 
 | Parameter| units | Description |
 |---- | ----| ---|
