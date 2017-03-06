@@ -3,7 +3,7 @@
 
 **Written by:** `RGBProcessor::CheckFocusAlignment( ... )`
 
-**Contents:**
+**Contents of Section `[One Two Three]`**
 
 | Parameter| units | Description |
 |---- | ----| ---|
