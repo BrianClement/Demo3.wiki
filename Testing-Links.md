@@ -7,6 +7,8 @@
 
 [Link text][reference text]
 
+[[]]
+
 abc def
 ghi
 
