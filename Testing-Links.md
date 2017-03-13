@@ -7,7 +7,7 @@
 
 [Link text][reference text]
 
-[[]]
+[[Another Page]]
 
 abc def
 ghi
