@@ -7,14 +7,13 @@
 
 [Text for link via a reference][reference text]
 
-[Text for link to another page in the wiki][Another Page]
-
 [[Another Page]]
 
-abc def
-ghi
+See more on [[Another Page]]
 
-abc def line ends with 2 spaces  
-ghi
+**The following doesn't work**:
+
+[Text for link to another page in the wiki][Another Page]
+
 
 [reference text]: https://docs.gitlab.com/ee/user/markdown.html
